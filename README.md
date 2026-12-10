@@ -1,6 +1,12 @@
-# Hi, I'm Avais Ismail 👋
+<p align="center">
+  <img src="./banner.svg" alt="Avais Ismail — Cloud & Data Engineer" width="100%">
+</p>
 
-**Cloud & Data Engineer** based in Berlin 🇩🇪 - I build cloud infrastructure and ETL pipelines on AWS that turn raw data into something reliable, queryable and useful.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Building+ETL+pipelines+on+AWS;Turning+raw+data+into+reliable+insights;Python+%C2%B7+SQL+%C2%B7+Terraform+%C2%B7+CI%2FCD;Open+to+Cloud+%26+Data+Engineering+roles+in+Germany" alt="Typing intro">
+</p>
+
+I build cloud infrastructure and ETL pipelines on AWS that turn raw data into something reliable, queryable and useful.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-avaisismail46-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avaisismail46)
 [![Email](https://img.shields.io/badge/Email-avaisismail01%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avaisismail01@gmail.com)
@@ -83,4 +89,5 @@ I'm actively looking for **full-time Cloud Engineering and Data Engineering role
 - 💼 LinkedIn: [linkedin.com/in/avaisismail46](https://www.linkedin.com/in/avaisismail46)
 - 📧 Email: [avaisismail01@gmail.com](mailto:avaisismail01@gmail.com)
 
-> *"Good data engineering is invisible - until it isn't."*
+> *"Good data engineering is invisible — until it isn't."*
+
