@@ -16,27 +16,31 @@ I build cloud infrastructure and ETL pipelines on AWS that turn raw data into so
 
 ## 🔎 About Me
 
-- 🎓 **M.Sc. Computer Science** — IU International University of Applied Sciences, Berlin (2023 – 2025)
+- 🎓 **M.Sc. Computer Science** - IU International University of Applied Sciences, Berlin (2023 – 2025)
   - Thesis: *Automating ETL Pipelines in Cloud Environments for Real-Time Data Processing*
-- 🎓 **B.E. Information Science & Engineering** — Maharaja Institute of Technology Mysore (2018 – 2022)
+- 🎓 **B.E. Information Science & Engineering** - Maharaja Institute of Technology Mysore (2018 – 2022)
 - ☁️ Currently going deeper into **lakehouse architecture** with Apache Iceberg on AWS
-- 🗣️ English (C2) · German (B1, conversational)
+- 🗣️ English (IELTS 6.0) · German (B1, conversational)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌦️ [WeatherFlow ETL](https://github.com/avaisismail01/weatherflow-etl)
-End-to-end **AWS ETL pipeline** that ingests weather data, stores and transforms it, and makes it queryable.
-`Python` `Amazon S3` `EC2` `IAM` `VPC / Security Groups`
-
 ### 📊 [AWS Cloud Server Dashboard](https://github.com/avaisismail01/aws-cloud-server-dashboard)
-Flask dashboard deployed on **EC2** that monitors live server health — CPU, memory, disk, uptime, hostname and OS — served behind **Nginx** as a reverse proxy and locked down with AWS security groups.
-`Python` `Flask` `psutil` `Jinja2` `Nginx` `AWS EC2`
+Flask dashboard deployed on an **Ubuntu EC2** server that monitors live server health (CPU, memory, disk, uptime, hostname and OS), served publicly behind **Nginx** as a reverse proxy and locked down with AWS security groups.
+`Python` `Flask` `psutil` `Jinja2` `Nginx` `AWS EC2` `Ubuntu`
 
-### 🎙️ Detecting Deepfake Voices Using Machine Learning
-Audio classification model that separates real from synthetic voices using MFCC features and deep learning.
-`Python` `LibROSA` `MFCC` `CNN / RNN`
+### ☁️ [WeatherFlow Cloud](https://github.com/avaisismail01/weatherflow-cloud)
+**Serverless data lake on AWS** that collects weather data every hour, cleans it daily with PySpark and makes it queryable with SQL. The whole stack is defined in **Terraform**, tested in **GitHub Actions** and monitored with email alerts, and runs for **under $1 a month**.
+- Hourly **Lambda** extraction → raw JSON in **S3** → daily **Glue (PySpark)** job → partitioned Parquet → **Athena** SQL
+- Least-privilege IAM, encrypted private S3, budget alerts and query limits by design
+- 0 duplicate rows and 0 missing hours on every complete day; the city summary query in Athena scans only 28 KB
+
+`AWS Lambda` `S3` `Glue` `PySpark` `Athena` `EventBridge` `CloudWatch` `SNS` `Terraform` `GitHub Actions`
+
+### 🌦️ [WeatherFlow ETL](https://github.com/avaisismail01/weatherflow-etl)
+End-to-end **Python ETL pipeline** that collects live weather data for German cities every hour, validates it and loads it into SQLite for analysis and charts. Runs are **idempotent**, so re-running never creates duplicates, and one failing city never stops the run. This is the local version that WeatherFlow Cloud rebuilds on AWS.
+`Python` `REST APIs` `SQLite` `matplotlib` `Windows Task Scheduler`
 
 ---
 
@@ -52,15 +56,17 @@ Audio classification model that separates real from synthetic voices using MFCC 
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**AWS Services:** EC2 · S3 · IAM (least privilege) · VPC & Security Groups · CloudWatch
+**AWS Services:** EC2 · S3 · Lambda · Glue · Athena · EventBridge · CloudWatch · SNS · IAM (least privilege) · VPC & Security Groups
 
 **Data Engineering**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Apache Iceberg](https://img.shields.io/badge/Apache%20Iceberg-learning-4E8EE9?style=for-the-badge&logo=apache&logoColor=white)
 
-ETL / ELT pipelines · Data pipelines · Data modelling
+ETL / ELT pipelines · Serverless data lakes · Parquet & partitioning · Data quality checks
 
 **Programming & Web**
 
@@ -78,7 +84,7 @@ ETL / ELT pipelines · Data pipelines · Data modelling
 
 ## 📜 Certifications
 
-- **Python 101 for Data Science** (PY0101EN) — IBM / Cognitive Class, 2026
+- **Python 101 for Data Science** (PY0101EN) - IBM / Cognitive Class, 2026
 
 ---
 
@@ -90,4 +96,3 @@ I'm actively looking for **full-time Cloud Engineering and Data Engineering role
 - 📧 Email: [avaisismail01@gmail.com](mailto:avaisismail01@gmail.com)
 
 > *"Good data engineering is invisible - until it isn't."*
-
