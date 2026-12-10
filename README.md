@@ -1,6 +1,6 @@
 # Hi, I'm Avais Ismail 👋
 
-**Cloud & Data Engineer** based in Berlin 🇩🇪 — I build cloud infrastructure and ETL pipelines on AWS that turn raw data into something reliable, queryable and useful.
+**Cloud & Data Engineer** based in Berlin 🇩🇪 - I build cloud infrastructure and ETL pipelines on AWS that turn raw data into something reliable, queryable and useful.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-avaisismail46-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avaisismail46)
 [![Email](https://img.shields.io/badge/Email-avaisismail01%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avaisismail01@gmail.com)
