@@ -1,16 +1,86 @@
-## Hi there 👋
+# Hi, I'm Avais Ismail 👋
 
-<!--
-**avaisismail01/avaisismail01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cloud & Data Engineer** based in Berlin 🇩🇪 — I build cloud infrastructure and ETL pipelines on AWS that turn raw data into something reliable, queryable and useful.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-avaisismail46-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avaisismail46)
+[![Email](https://img.shields.io/badge/Email-avaisismail01%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avaisismail01@gmail.com)
+![Open to work](https://img.shields.io/badge/Open%20to%20work-Cloud%20%2F%20Data%20Engineering%20%C2%B7%20Germany-2EA44F?style=for-the-badge)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔎 About Me
+
+- 🎓 **M.Sc. Computer Science** — IU International University of Applied Sciences, Berlin (2023 – 2025)
+  - Thesis: *Automating ETL Pipelines in Cloud Environments for Real-Time Data Processing*
+- 🎓 **B.E. Information Science & Engineering** — Maharaja Institute of Technology Mysore (2018 – 2022)
+- ☁️ Currently going deeper into **lakehouse architecture** with Apache Iceberg on AWS
+- 🗣️ English (IELTS 6.0) · German (B1, conversational)
+
+---
+
+## 🚀 Featured Projects
+
+### 🌦️ [WeatherFlow ETL](https://github.com/avaisismail01/weatherflow-etl)
+End-to-end **AWS ETL pipeline** that ingests weather data, stores and transforms it, and makes it queryable.
+`Python` `Amazon S3` `EC2` `IAM` `VPC / Security Groups`
+
+### 📊 [AWS Cloud Server Dashboard](https://github.com/avaisismail01/aws-cloud-server-dashboard)
+Flask dashboard deployed on **EC2** that monitors live server health — CPU, memory, disk, uptime, hostname and OS — served behind **Nginx** as a reverse proxy and locked down with AWS security groups.
+`Python` `Flask` `psutil` `Jinja2` `Nginx` `AWS EC2`
+
+### 🎙️ Detecting Deepfake Voices Using Machine Learning
+Audio classification model that separates real from synthetic voices using MFCC features and deep learning.
+`Python` `LibROSA` `MFCC` `CNN / RNN`
+
+---
+
+## 🛠️ Tech Stack
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**AWS Services:** EC2 · S3 · IAM (least privilege) · VPC & Security Groups · CloudWatch
+
+**Data Engineering**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Apache Iceberg](https://img.shields.io/badge/Apache%20Iceberg-learning-4E8EE9?style=for-the-badge&logo=apache&logoColor=white)
+
+ETL / ELT pipelines · Data pipelines · Data modelling
+
+**Programming & Web**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Jinja](https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+**Ways of Working:** Agile (Scrum / Kanban) · CI/CD · Infrastructure as Code
+
+---
+
+## 📜 Certifications
+
+- **Python 101 for Data Science** (PY0101EN) — IBM / Cognitive Class, 2026
+
+---
+
+## 📫 Let's Connect
+
+I'm actively looking for **full-time Cloud Engineering and Data Engineering roles in Germany**. If you're hiring or want to talk pipelines, AWS or data platforms, reach out:
+
+- 💼 LinkedIn: [linkedin.com/in/avaisismail46](https://www.linkedin.com/in/avaisismail46)
+- 📧 Email: [avaisismail01@gmail.com](mailto:avaisismail01@gmail.com)
+
+> *"Good data engineering is invisible — until it isn't."*
