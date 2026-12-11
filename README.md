@@ -20,7 +20,7 @@ I build cloud infrastructure and ETL pipelines on AWS that turn raw data into so
   - Thesis: *Automating ETL Pipelines in Cloud Environments for Real-Time Data Processing*
 - 🎓 **B.E. Information Science & Engineering** - Maharaja Institute of Technology Mysore (2018 – 2022)
 - ☁️ Currently going deeper into **lakehouse architecture** with Apache Iceberg on AWS
-- 🗣️ English (IELTS 6.0) · German (B1, conversational)
+- 🗣️ English (C2) · German (B1, conversational)
 
 ---
 
